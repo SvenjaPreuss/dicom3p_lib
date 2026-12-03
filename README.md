@@ -127,7 +127,7 @@ Requires **Python 3.9+** (tested with Python 3.10).
 
 ```bash
 # 1. Navigate into the Removenoise directory
-cd Removenoise
+cd dicom3p_lib
 
 # 2. (Recommended) Create and activate a virtual environment
 python -m venv .venv
