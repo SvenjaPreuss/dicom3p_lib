@@ -177,7 +177,6 @@ def main(argv=None):
     print(f"  File pattern:  {args.dicom_re}")
     print(f"  Folders found: {len(dicom_folders)}")
 
-
     for dicom_folder in tqdm(dicom_folders, desc="Processing DICOM folders", unit="folder"):
         output_folder = args.output_folder / f"{dicom_folder.name}_cleaned"
 
